@@ -24,8 +24,8 @@ RUN apt-get update \
 
 ARG KERNEL_BRANCH=6.1
 # renovate: datasource=github-tags depName=gregkh/linux
-ARG KERNEL_COMMIT=1ca1436ccc68275d0b43b6a730b3940fcc46b7c2
-ARG KERNEL_VERSION=6.1.193
+ARG KERNEL_COMMIT=4560fa720c48d7341a248bbd0d722db71ba6b421
+ARG KERNEL_VERSION=6.1.194
 
 # Fail unless the tag resolves to the pinned commit.
 RUN git clone --depth 1 -c advice.detachedHead=false \
