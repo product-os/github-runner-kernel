@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency gregkh/linux to v6.1.195
+      hash: bf8db9b4b7df800e30078f290f3b21c285743a30
+      body: |
+        Update gregkh/linux from 6.1.193 to 6.1.195
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.6.35
+  title: ""
+  date: 2026-12-17T18:05:42.362Z
+- commits:
     - subject: Pin the kernel source to a commit
       hash: 77453160807ad3ac9f4579a1ac9bd6bbb0e5d856
       body: |
