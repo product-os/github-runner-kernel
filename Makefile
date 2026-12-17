@@ -2,8 +2,8 @@ SHELL := /bin/bash
 ARCH ?= $(shell uname -m)
 KERNEL_BRANCH ?= 6.1
 # renovate: datasource=github-tags depName=gregkh/linux
-KERNEL_COMMIT ?= 1ca1436ccc68275d0b43b6a730b3940fcc46b7c2
-KERNEL_VERSION ?= 6.1.193
+KERNEL_COMMIT ?= 69b5e7ce35d05db6f1ce2d86e6aa3251eef12e96
+KERNEL_VERSION ?= 6.1.195
 MAKEFILE_DIR := $(realpath $(shell dirname $(firstword $(MAKEFILE_LIST))))
 
 # normalize machine to docker platform
