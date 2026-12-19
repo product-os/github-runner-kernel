@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update debian:bookworm-slim Docker digest to 8fc2319
+      hash: 8fb06e21ffe2a439be905454397d485bff724b2d
+      body: |
+        Update debian
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.6.36
+  title: ""
+  date: 2026-12-19T02:56:43.934Z
+- commits:
     - subject: Update dependency gregkh/linux to v6.1.195
       hash: bf8db9b4b7df800e30078f290f3b21c285743a30
       body: |
