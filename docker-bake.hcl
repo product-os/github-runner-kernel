@@ -4,11 +4,11 @@ variable "KERNEL_BRANCH" {
 
 # renovate: datasource=github-tags depName=gregkh/linux
 variable "KERNEL_COMMIT" {
-  default = "69b5e7ce35d05db6f1ce2d86e6aa3251eef12e96"
+  default = "bba45698ca6fbf59c8640ade52f99d6085ef2b71"
 }
 
 variable "KERNEL_VERSION" {
-  default = "6.1.195"
+  default = "6.1.196"
 }
 
 target "default" {
@@ -29,7 +29,7 @@ target "linux61" {
   args = {
     KERNEL_BRANCH  = "6.1"
     # renovate: datasource=github-tags depName=gregkh/linux
-    KERNEL_COMMIT  = "69b5e7ce35d05db6f1ce2d86e6aa3251eef12e96"
-    KERNEL_VERSION = "6.1.195"
+    KERNEL_COMMIT  = "bba45698ca6fbf59c8640ade52f99d6085ef2b71"
+    KERNEL_VERSION = "6.1.196"
   }
 }
